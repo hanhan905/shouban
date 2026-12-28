@@ -17,7 +17,9 @@ TRUNCATED_AGE = 10_000  # 首根K线早于缓存起点的老股票，上市天�
 # ---------------------------------------------------------------- ST 与行业（按时点）
 
 def _asof(left: pd.DataFrame, right: pd.DataFrame) -> pd.DataFrame:
-    left, right = (x.assign(date=x.date.astype("datetime64[ns]")) for x in (left, right))
+    left, right = (
+        x.assign(date=x.date.astype("datetime64[ns]"), code=x.code.astype(str)) for x in (left, right)
+    )
     return pd.merge_asof(left, right, on="date", by="code")
 
 
@@ -30,8 +32,12 @@ def st_flags(df: pd.DataFrame, sz_names: pd.DataFrame, sh_events: pd.DataFrame, 
     sz_init = pd.DataFrame({"code": first.code, "date": pd.Timestamp("1990-01-01"), "st": is_bad(first.name_before)})
     # 公告日收盘后披露，次一交易日停牌/生效；戴帽按公告日起算（保守），摘帽按公告后第 2 天起算
     sh = sh_events.copy()
-    sh["st"] = sh.title.str.contains("实施")
-    sh["date"] = sh.date + pd.to_timedelta(np.where(sh.st, 0, 2), unit="D")
+    if sh.empty:
+        sh = pd.DataFrame({"code": pd.Series(dtype=str), "date": pd.Series(dtype="datetime64[ns]"),
+                           "title": pd.Series(dtype=str), "st": pd.Series(dtype=bool)})
+    else:
+        sh["st"] = sh.title.str.contains("实施")
+        sh["date"] = sh.date + pd.to_timedelta(np.where(sh.st, 0, 2), unit="D")
     events = pd.concat([sz_init, sz_ev, sh[["code", "date", "st"]]], ignore_index=True)
     # 没有任何事件记录、但当前名称带 ST 的（早于公告检索起点戴帽），视为一直是 ST
     known = set(events.code)
