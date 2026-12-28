@@ -1,0 +1,68 @@
+{
+ "date": "2026-12-24",
+ "collected_at": "2026-12-28T11:53:01+08:00",
+ "sources_ok": [
+  "eastmoney",
+  "tonghuashun"
+ ],
+ "errors": {},
+ "source_notes": {
+  "eastmoney": "push2ex 涨停/炸板/跌停/强势股池，近端可用，更早日期会返回空池",
+  "tonghuashun": "dataapi 涨停池与炸板池，含涨停原因；实测大约保留近一年",
+  "xuangubao": "flash-api 连接失败，未采用",
+  "sina": "公开行情接口没有涨停原因、封板时间或封单额，未作为盘口源"
+ },
+ "counts": {
+  "eastmoney_zt": {
+   "available": true,
+   "reported_count": 62,
+   "rows": 62,
+   "response_qdate": 20261228
+  },
+  "eastmoney_zb": {
+   "available": true,
+   "reported_count": 23,
+   "rows": 23,
+   "response_qdate": 20261228
+  },
+  "eastmoney_dt": {
+   "available": true,
+   "reported_count": 14,
+   "rows": 14,
+   "response_qdate": 20261228
+  },
+  "tonghuashun_zt": {
+   "available": true,
+   "reported_count": 62,
+   "rows": 62,
+   "response_qdate": null
+  },
+  "tonghuashun_zb": {
+   "available": true,
+   "reported_count": 22,
+   "rows": 22,
+   "response_qdate": null
+  }
+ },
+ "summary": {
+  "date": "2026-12-24",
+  "limit_up": 62,
+  "broken": 23,
+  "with_reason": 62,
+  "with_industry": 62,
+  "with_first_seal": 62,
+  "with_seal_amount": 62,
+  "with_breaks": 62
+ },
+ "missing_fields": {
+  "concept": "东方财富与同花顺本次接口都没有返回独立概念板块列表",
+  "reason_on_broken": "同花顺炸板池的 reason_type 实测为空，涨停原因只在涨停池保留",
+  "boards_from_ths": "同花顺只给 high_days 文本，连板数取东方财富 lbc",
+  "breaks_null": "同花顺 open_num 为空时保持为空，不改写成 0"
+ },
+ "complete": true,
+ "limit_down_count": 14,
+ "limit_down_available": true,
+ "write": "written",
+ "rows": 85
+}

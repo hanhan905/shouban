@@ -1,0 +1,422 @@
+{
+ "end_date": "2026-12-25",
+ "window": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24",
+  "2026-12-25"
+ ],
+ "ledger_days": [
+  "2026-12-25"
+ ],
+ "missing_ledger": [
+  "2026-12-21",
+  "2026-12-22",
+  "2026-12-23",
+  "2026-12-24"
+ ],
+ "replay_picks": {
+  "2026-12-21": [],
+  "2026-12-22": [],
+  "2026-12-23": [],
+  "2026-12-24": [],
+  "2026-12-25": []
+ },
+ "cash_days": [
+  "2026-12-25"
+ ],
+ "closed_trades": 0,
+ "win_rate": null,
+ "mean_net": null,
+ "open_or_pending": [],
+ "sentiment_path": [
+  {
+   "date": "2026-12-21",
+   "n_up": 85,
+   "n_broke": 32,
+   "n_down": 10,
+   "max_board": 4,
+   "market_score": 74.1,
+   "action": null
+  },
+  {
+   "date": "2026-12-22",
+   "n_up": 31,
+   "n_broke": 30,
+   "n_down": 23,
+   "max_board": 4,
+   "market_score": 49.2,
+   "action": null
+  },
+  {
+   "date": "2026-12-23",
+   "n_up": 32,
+   "n_broke": 23,
+   "n_down": 23,
+   "max_board": 5,
+   "market_score": 35.5,
+   "action": null
+  },
+  {
+   "date": "2026-12-24",
+   "n_up": 63,
+   "n_broke": 25,
+   "n_down": 14,
+   "max_board": 3,
+   "market_score": 75.9,
+   "action": null
+  },
+  {
+   "date": "2026-12-25",
+   "n_up": 24,
+   "n_broke": 21,
+   "n_down": 67,
+   "max_board": 4,
+   "market_score": 59.4,
+   "action": "空仓"
+  }
+ ],
+ "missed": [
+  {
+   "signal_date": "2026-12-21",
+   "code": "000736",
+   "name": null,
+   "next_close_ret": 0.1005,
+   "industry": "房地产服",
+   "reason": "轻资产运营+物业服务+数据中心+中交集团协同",
+   "first_seal": "13:00:06",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "603122",
+   "name": null,
+   "next_close_ret": 0.1004,
+   "industry": "医药商业",
+   "reason": "两岸医疗+AI医疗+医药流通",
+   "first_seal": "11:01:21",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "603712",
+   "name": null,
+   "next_close_ret": 0.1003,
+   "industry": "军工电子",
+   "reason": "军工通信+卫星互联网+商业航天",
+   "first_seal": "10:18:31",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "000795",
+   "name": null,
+   "next_close_ret": 0.1003,
+   "industry": "金属新材",
+   "reason": "稀土永磁+磁材扩产+机器人",
+   "first_seal": "10:17:36",
+   "breaks": 3
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "603696",
+   "name": null,
+   "next_close_ret": 0.1003,
+   "industry": "调味发酵",
+   "reason": "复合调味品+沙县小吃+对台贸易",
+   "first_seal": "10:53:49",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "000985",
+   "name": null,
+   "next_close_ret": 0.1002,
+   "industry": "炼化及贸",
+   "reason": "石油树脂+聚丙烯+央企背景",
+   "first_seal": "10:30:24",
+   "breaks": 2
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "603777",
+   "name": null,
+   "next_close_ret": 0.1001,
+   "industry": "休闲食品",
+   "reason": "新鲜生活店+休闲食品+IP运营",
+   "first_seal": "10:43:08",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "002017",
+   "name": null,
+   "next_close_ret": 0.1001,
+   "industry": "通信设备",
+   "reason": "后量子密码+数字身份安全+央企",
+   "first_seal": "09:46:36",
+   "breaks": 10
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "603080",
+   "name": null,
+   "next_close_ret": 0.1,
+   "industry": "燃气Ⅱ",
+   "reason": "人形机器人+滚珠丝杠+燃气主业聚焦",
+   "first_seal": "09:40:57",
+   "breaks": 3
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "002104",
+   "name": null,
+   "next_close_ret": 0.1,
+   "industry": "通信设备",
+   "reason": "量子科技+数字货币+数据安全+量子SIM",
+   "first_seal": "09:30:57",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "605118",
+   "name": null,
+   "next_close_ret": 0.0999,
+   "industry": "计算机设",
+   "reason": "机器人视觉+无人机光学+股份回购",
+   "first_seal": "09:30:18",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "002101",
+   "name": null,
+   "next_close_ret": 0.0999,
+   "industry": "汽车零部",
+   "reason": "机器人关节模组壳体+低空经济+国企改革",
+   "first_seal": "09:41:18",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "603221",
+   "name": null,
+   "next_close_ret": 0.0999,
+   "industry": "家居用品",
+   "reason": "存储测试+拟收欧康诺+PVC地板",
+   "first_seal": "09:30:19",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "000525",
+   "name": null,
+   "next_close_ret": 0.0998,
+   "industry": "农化制品",
+   "reason": "吡啶碱+百草枯+合成生物+“羊”字辈",
+   "first_seal": "13:05:48",
+   "breaks": 2
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "002918",
+   "name": null,
+   "next_close_ret": 0.0998,
+   "industry": "家居用品",
+   "reason": "建筑陶瓷+珠海晶瓷+海外基地",
+   "first_seal": "10:14:48",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "002086",
+   "name": null,
+   "next_close_ret": 0.0997,
+   "industry": "农产品加",
+   "reason": "海洋养殖+大健康+董事会换届+“羊”字辈",
+   "first_seal": "09:43:30",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "600579",
+   "name": null,
+   "next_close_ret": 0.0995,
+   "industry": "专用设备",
+   "reason": "熔盐储能+机器人概念+并购重组+央企",
+   "first_seal": "11:13:31",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "600293",
+   "name": null,
+   "next_close_ret": 0.099,
+   "industry": "玻璃玻纤",
+   "reason": "重组方案调整+锂电电解液+浮法玻璃",
+   "first_seal": "09:30:12",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "001326",
+   "name": null,
+   "next_close_ret": 0.0974,
+   "industry": "照明设备",
+   "reason": "机器人零部件+薄膜铌酸锂+硅光+植物照明",
+   "first_seal": "09:31:54",
+   "breaks": 2
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "603955",
+   "name": null,
+   "next_close_ret": 0.0886,
+   "industry": "基础建设",
+   "reason": "羽毛球机器人+宠物经济+文旅+证券简称变更",
+   "first_seal": "09:39:09",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "301268",
+   "name": null,
+   "next_close_ret": 0.087,
+   "industry": "通用设备",
+   "reason": "人形机器人+液冷+精密结构件",
+   "first_seal": "09:33:21",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-23",
+   "code": "003043",
+   "name": null,
+   "next_close_ret": 0.0776,
+   "industry": "半导体",
+   "reason": "半导体设备+精密金属结构件+增资扩产",
+   "first_seal": "09:35:36",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "000837",
+   "name": null,
+   "next_close_ret": 0.0692,
+   "industry": "通用设备",
+   "reason": "机器人概念+RV减速器+机床",
+   "first_seal": "09:34:21",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "003040",
+   "name": null,
+   "next_close_ret": 0.0647,
+   "industry": "通信设备",
+   "reason": "量子加密+数字人民币+eSIM",
+   "first_seal": "09:36:18",
+   "breaks": 1
+  },
+  {
+   "signal_date": "2026-12-24",
+   "code": "000026",
+   "name": null,
+   "next_close_ret": 0.061,
+   "industry": "饰品",
+   "reason": "人形机器人+精密减速器+液冷",
+   "first_seal": "09:37:18",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-22",
+   "code": "603719",
+   "name": null,
+   "next_close_ret": 0.0592,
+   "industry": "休闲食品",
+   "reason": "休闲食品+一品一链+业绩扭亏",
+   "first_seal": "10:02:57",
+   "breaks": 0
+  },
+  {
+   "signal_date": "2026-12-21",
+   "code": "301047",
+   "name": null,
+   "next_close_ret": 0.0542,
+   "industry": "生物制品",
+   "reason": "AI靶点蛋白+CRO+生物试剂",
+   "first_seal": "09:56:15",
+   "breaks": 0
+  }
+ ],
+ "wrong": [],
+ "pool_notes": [
+  {
+   "date": "2026-12-21",
+   "stored": true,
+   "limit_up": 86,
+   "broken": 31,
+   "sources_ok": [
+    "eastmoney",
+    "tonghuashun"
+   ],
+   "errors": {}
+  },
+  {
+   "date": "2026-12-22",
+   "stored": true,
+   "limit_up": 32,
+   "broken": 28,
+   "sources_ok": [
+    "eastmoney",
+    "tonghuashun"
+   ],
+   "errors": {}
+  },
+  {
+   "date": "2026-12-23",
+   "stored": true,
+   "limit_up": 32,
+   "broken": 18,
+   "sources_ok": [
+    "eastmoney",
+    "tonghuashun"
+   ],
+   "errors": {}
+  },
+  {
+   "date": "2026-12-24",
+   "stored": true,
+   "limit_up": 62,
+   "broken": 23,
+   "sources_ok": [
+    "eastmoney",
+    "tonghuashun"
+   ],
+   "errors": {}
+  },
+  {
+   "date": "2026-12-25",
+   "stored": true,
+   "limit_up": 24,
+   "broken": 15,
+   "sources_ok": [
+    "eastmoney",
+    "tonghuashun"
+   ],
+   "errors": {}
+  }
+ ],
+ "hypotheses": [
+  "漏抓样本里有首次封板晚于 10:30 的首板，可单独统计封板时间与次日溢价，不在本周改门槛。",
+  "漏抓样本已留下涨停原因原文，可按原因文本做描述统计，确认是否集中在少数题材。",
+  "漏抓样本已留下行业，可看高溢价是否集中在当周涨停家数上升的行业。",
+  "本周按冻结规则回看全部空仓，漏抓清单反映的是空仓期间出现的次日高溢价首板，用来观察而不是下调及格线。"
+ ],
+ "frozen": {
+  "min_market": 90,
+  "min_score": 95,
+  "note": "复盘不修改冻结参数"
+ },
+ "miss_rule": "漏抓观察线：通过硬过滤的首板，次日收盘涨幅不低于 5%，并且当日没有入选"
+}
