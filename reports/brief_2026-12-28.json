@@ -1,0 +1,180 @@
+{
+ "session": {
+  "run_date": "2026-12-28",
+  "is_trading_day": true,
+  "session_closed": true,
+  "can_book": true,
+  "reason": ""
+ },
+ "is_trading_day": true,
+ "last_signal_date": "2026-12-28",
+ "booked": true,
+ "screen": {
+  "date": "2026-12-28",
+  "market_score": 56.8,
+  "market_gate": 90.0,
+  "score_gate": 95.0,
+  "candidates": 30,
+  "best_score": 90.9,
+  "action": "空仓",
+  "cash_reasons": [
+   "市场情绪分 56.8 低于及格线 90",
+   "最高综合分 90.9 低于及格线 95"
+  ],
+  "picks": [],
+  "watch_only": [
+   {
+    "code": "603115",
+    "name": "海星股份",
+    "score": 90.9
+   },
+   {
+    "code": "002487",
+    "name": "大金重工",
+    "score": 89.8
+   },
+   {
+    "code": "603826",
+    "name": "坤彩科技",
+    "score": 84.3
+   },
+   {
+    "code": "605566",
+    "name": "福莱蒽特",
+    "score": 84.0
+   },
+   {
+    "code": "605006",
+    "name": "山东玻纤",
+    "score": 83.5
+   }
+  ],
+  "discipline": {
+   "signal": "信号在 T 日收盘后计算，T 日不能买入。",
+   "buy": "T+1 开盘涨幅须在 -5% 至 +5%，且开盘价未到涨停；否则放弃。挂 T 日收盘价低吸，若低开则按开盘价成交；全天最低价未低于该限价则放弃。",
+   "sell": "买入当日不能卖。次日起止损 10%、止盈 5%；同一天两者都触及时按止损。最多持有 5 个可卖交易日，到期收盘仍涨停则继续持有，最长 10 日。跌停无法卖出时顺延。",
+   "size": "单只不超过当时权益的三分之一；当日无标的则空仓，不递补。"
+  },
+  "market": {
+   "n_up": 43.0,
+   "n_broke": 16.0,
+   "n_down": 46.0,
+   "max_board": 3.0,
+   "promote_rate": 0.25,
+   "broke_rate": 0.2711864406779661,
+   "up_premium_close": 0.018919377645123123,
+   "first_intraday": 0.033242808134580186,
+   "adv_ratio": 0.35977675901933426,
+   "amount_ratio": 0.7563774964639,
+   "sh_bias20": -0.018050998391404893,
+   "zz1000_ret": -0.005525691006461497
+  }
+ },
+ "pool": {
+  "date": "2026-12-28",
+  "collected_at": "2026-12-28T16:18:39+08:00",
+  "sources_ok": [
+   "eastmoney",
+   "tonghuashun"
+  ],
+  "errors": {},
+  "source_notes": {
+   "eastmoney": "push2ex 涨停/炸板/跌停/强势股池，近端可用，更早日期会返回空池",
+   "tonghuashun": "dataapi 涨停池与炸板池，含涨停原因；实测大约保留近一年",
+   "xuangubao": "flash-api 连接失败，未采用",
+   "sina": "公开行情接口没有涨停原因、封板时间或封单额，未作为盘口源"
+  },
+  "counts": {
+   "eastmoney_zt": {
+    "available": true,
+    "reported_count": 44,
+    "rows": 44,
+    "response_qdate": 20261228
+   },
+   "eastmoney_zb": {
+    "available": true,
+    "reported_count": 16,
+    "rows": 16,
+    "response_qdate": 20261228
+   },
+   "eastmoney_dt": {
+    "available": true,
+    "reported_count": 46,
+    "rows": 46,
+    "response_qdate": 20261228
+   },
+   "tonghuashun_zt": {
+    "available": true,
+    "reported_count": 44,
+    "rows": 44,
+    "response_qdate": null
+   },
+   "tonghuashun_zb": {
+    "available": true,
+    "reported_count": 16,
+    "rows": 16,
+    "response_qdate": null
+   }
+  },
+  "summary": {
+   "date": "2026-12-28",
+   "limit_up": 44,
+   "broken": 16,
+   "with_reason": 44,
+   "with_industry": 44,
+   "with_first_seal": 44,
+   "with_seal_amount": 44,
+   "with_breaks": 44
+  },
+  "missing_fields": {
+   "concept": "东方财富与同花顺本次接口都没有返回独立概念板块列表",
+   "reason_on_broken": "同花顺炸板池的 reason_type 实测为空，涨停原因只在涨停池保留",
+   "boards_from_ths": "同花顺只给 high_days 文本，连板数取东方财富 lbc",
+   "breaks_null": "同花顺 open_num 为空时保持为空，不改写成 0"
+  },
+  "complete": true,
+  "limit_down_count": 46,
+  "limit_down_available": true,
+  "write": "written",
+  "rows": 60
+ },
+ "paper_recent": [
+  {
+   "signal_date": "2026-12-25",
+   "recorded_at": "2026-12-28T11:50:56",
+   "market_score": 59.4,
+   "n_up": 24.0,
+   "n_broke": 21.0,
+   "n_down": 67.0,
+   "max_board": 4.0,
+   "candidates": 17,
+   "best_score": 76.3,
+   "action": "空仓",
+   "cash_reasons": [
+    "市场情绪分 59.4 低于及格线 90",
+    "最高综合分 76.3 低于及格线 95"
+   ],
+   "picks": [],
+   "settled": true
+  },
+  {
+   "signal_date": "2026-12-28",
+   "recorded_at": "2026-12-28T16:18:39",
+   "market_score": 56.8,
+   "n_up": 43.0,
+   "n_broke": 16.0,
+   "n_down": 46.0,
+   "max_board": 3.0,
+   "candidates": 30,
+   "best_score": 90.9,
+   "action": "空仓",
+   "cash_reasons": [
+    "市场情绪分 56.8 低于及格线 90",
+    "最高综合分 90.9 低于及格线 95"
+   ],
+   "picks": [],
+   "settled": true
+  }
+ ],
+ "already_booked": false
+}
