@@ -1,0 +1,9 @@
+[project]
+name = "firstboard"
+version = "0.1.0"
+description = "A股首板策略：研究、严格 T+1 回测与每日 0~3 只选股"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "scripts"]
